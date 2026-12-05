@@ -58,14 +58,11 @@ Follow the project and stay updated!
   <a href="https://github.com/sandusimbotean-ui">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_YOUTUBE_LINK">
+  <a href="https://youtube.com/@alecsxsi_07">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
   </a>
-  <a href="YOUR_INSTAGRAM_LINK">
+  <a href="https://www.instagram.com/alecsxsi?evlk=MXA3ZGJ0dnd1OWtoZA==">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="YOUR_DISCORD_INVITE">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
   </a>
 </p>🛠️ Project Information
 
