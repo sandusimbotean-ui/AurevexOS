@@ -32,6 +32,7 @@ Our goal is simple: make your Android experience feel different.
 Features may vary depending on the release.
 
 📥 Download AurevexOS
+https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.3.5.apk
 
 Current version: 3.5
 
