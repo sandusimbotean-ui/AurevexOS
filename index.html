@@ -5,1009 +5,347 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090b12">
-<meta name="description" content="AurevexOS 3.5 — A different Android experience. Discover Aurevex AI, customization and a new visual experience.">
-
-<title>AurevexOS — Beyond the Ordinary</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="description" content="AurevexOS — a modern Android launcher built for a cleaner, more personal home screen.">
+<title>AurevexOS — Your phone. Your experience.</title>
 
 <style>
 :root {
-  --bg:#080a10;
-  --text:#f8f8ff;
-  --muted:#a3a7b9;
-  --purple:#a78bfa;
-  --blue:#79b7ff;
-  --glass:rgba(255,255,255,.055);
-  --border:rgba(255,255,255,.13);
-  --radius:25px;
+  --bg: #090b12;
+  --panel: rgba(255,255,255,.065);
+  --border: rgba(255,255,255,.11);
+  --text: #f5f6ff;
+  --muted: #a5a9bb;
+  --accent: #9b7bff;
+  --accent2: #5bc8ff;
 }
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html { scroll-behavior:smooth; }
-
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Inter,sans-serif;
-  overflow-x:hidden;
-}
-
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button,select { font:inherit; }
-
-/* BACKGROUND */
-
-.background {
-  position:fixed;
-  inset:0;
-  z-index:-5;
-  overflow:hidden;
-  pointer-events:none;
+  margin: 0;
+  color: var(--text);
   background:
-    radial-gradient(ellipse at 50% 0%,#222044 0%,transparent 65%),
-    #080a10;
+    radial-gradient(ellipse at 15% 10%, rgba(116,75,255,.22), transparent 38%),
+    radial-gradient(ellipse at 85% 35%, rgba(35,166,255,.13), transparent 35%),
+    var(--bg);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
 }
-
-.aurora {
-  position:absolute;
-  width:500px;
-  height:500px;
-  border-radius:50%;
-  filter:blur(140px);
-  opacity:.23;
-  animation:float 15s ease-in-out infinite alternate;
-}
-
-.a1 {
-  background:#7959ff;
-  top:-250px;
-  left:-150px;
-}
-
-.a2 {
-  background:#258bff;
-  right:-250px;
-  top:35%;
-  animation-delay:-5s;
-}
-
-.a3 {
-  background:#a13aff;
-  bottom:-350px;
-  left:25%;
-  animation-delay:-9s;
-}
-
-@keyframes float {
-  from { transform:translate(0,0) scale(1); }
-  to { transform:translate(70px,80px) scale(1.2); }
-}
-
-.background-grid {
-  position:absolute;
-  inset:0;
-  background-image:
-    linear-gradient(#ffffff08 1px,transparent 1px),
-    linear-gradient(90deg,#ffffff08 1px,transparent 1px);
-  background-size:65px 65px;
-  mask-image:linear-gradient(to bottom,black,transparent 85%);
-}
-
-/* GLASS SYSTEM */
-
-.glass {
-  background:
-    linear-gradient(135deg,
-      rgba(255,255,255,.105),
-      rgba(255,255,255,.025) 50%,
-      rgba(255,255,255,.055));
-  border:1px solid var(--border);
-  backdrop-filter:blur(28px) saturate(155%);
-  -webkit-backdrop-filter:blur(28px) saturate(155%);
-  box-shadow:
-    inset 0 1px 1px rgba(255,255,255,.12),
-    0 20px 65px rgba(0,0,0,.25);
-}
-
-.glass:hover {
-  border-color:rgba(181,161,255,.3);
-}
-
-/* NAVIGATION */
-
-.nav-wrap {
-  position:fixed;
-  z-index:100;
-  top:16px;
-  left:50%;
-  transform:translateX(-50%);
-  width:min(1160px,94%);
-}
-
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+.container { width: min(1120px, calc(100% - 40px)); margin: auto; }
 header {
-  min-height:70px;
-  border-radius:21px;
-  padding:12px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(9,11,18,.72);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,.07);
 }
-
-.logo {
-  font-size:21px;
-  font-weight:900;
-  letter-spacing:-1.2px;
-}
-
-.logo span {
-  background:linear-gradient(110deg,#c1a9ff,#72baff);
-  -webkit-background-clip:text;
-  color:transparent;
-}
-
 nav {
-  display:flex;
-  align-items:center;
-  gap:26px;
+  height: 72px; display: flex; align-items: center;
+  justify-content: space-between; gap: 20px;
 }
-
-nav a {
-  color:#c3c4d1;
-  font-size:12px;
-  transition:.2s;
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: .3px; }
+.logo {
+  width: 38px; height: 38px; border-radius: 13px;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white; font-weight: 900; font-size: 20px;
+  box-shadow: 0 5px 25px rgba(130,100,255,.3);
 }
-
-nav a:hover { color:white; }
-
-.nav-right {
-  display:flex;
-  align-items:center;
-  gap:12px;
+.navlinks { display: flex; align-items: center; gap: 25px; color: var(--muted); font-size: 14px; }
+.navlinks a:hover { color: white; }
+select {
+  color: white; background: #171927; border: 1px solid var(--border);
+  border-radius: 10px; padding: 9px 11px; outline: none;
 }
-
-.language {
-  color:white;
-  background:rgba(255,255,255,.07);
-  border:1px solid var(--border);
-  padding:10px;
-  border-radius:11px;
-  outline:none;
-  font-size:11px;
-  cursor:pointer;
-}
-
-.language option {
-  background:#171725;
-  color:white;
-}
-
-.menu {
-  display:none;
-  color:white;
-  background:var(--glass);
-  border:1px solid var(--border);
-  border-radius:11px;
-  padding:9px 13px;
-  font-size:19px;
-  cursor:pointer;
-}
-
-.nav-button {
-  padding:12px 17px;
-  border-radius:12px;
-  background:linear-gradient(110deg,#9279ff,#649dff);
-  color:white;
-  font-weight:700;
-}
-
-/* HERO */
-
-.hero {
-  min-height:850px;
-  padding:190px 20px 100px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  text-align:center;
-}
-
-.badge {
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  border-radius:50px;
-  padding:10px 17px;
-  color:#c8b9ff;
-  font-size:10px;
-  letter-spacing:2px;
-}
-
-.status-dot {
-  width:7px;
-  height:7px;
-  border-radius:50%;
-  background:#a78bfa;
-  box-shadow:0 0 14px #a78bfa;
-}
-
-.hero h1 {
-  margin-top:38px;
-  font-size:clamp(55px,9vw,110px);
-  line-height:.98;
-  letter-spacing:-7px;
-  font-weight:900;
-}
-
-.gradient {
-  background:linear-gradient(110deg,#c4adff,#85aaff,#a8dcff);
-  -webkit-background-clip:text;
-  color:transparent;
-}
-
-.hero-description {
-  max-width:570px;
-  color:var(--muted);
-  font-size:15px;
-  line-height:1.9;
-  margin:28px auto 32px;
-}
-
-.buttons {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:13px;
-}
-
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:16px 23px;
-  border-radius:14px;
-  font-size:12px;
-  font-weight:700;
-  transition:.25s;
-  cursor:pointer;
-}
-
-.btn:hover {
-  transform:translateY(-4px);
-  box-shadow:0 12px 35px #9278ff35;
-}
-
-.primary {
-  color:white;
-  background:linear-gradient(110deg,#987cff,#659bff);
-}
-
-.secondary {
-  background:rgba(255,255,255,.055);
-  border:1px solid var(--border);
-}
-
-.hero-bottom {
-  margin-top:65px;
-  color:#85869b;
-  font-size:10px;
-  letter-spacing:3px;
-}
-
-/* SECTION HEADINGS */
-
-section {
-  width:min(1150px,90%);
-  margin:auto;
-}
-
-.section-heading {
-  text-align:center;
-  margin-bottom:55px;
-}
-
+.hero { padding: 105px 0 85px; text-align: center; }
 .eyebrow {
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:3px;
-  color:#b19aff;
-  margin-bottom:17px;
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--border); background: var(--panel);
+  padding: 8px 13px; border-radius: 30px; color: #c9bbff;
+  font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
 }
-
-.section-heading h2 {
-  font-size:clamp(34px,6vw,58px);
-  letter-spacing:-3px;
-  line-height:1.12;
+.dot { width: 7px; height: 7px; background: #9d83ff; border-radius: 50%; box-shadow: 0 0 12px #9d83ff; }
+h1 {
+  font-size: clamp(45px, 8vw, 82px); line-height: 1.02;
+  letter-spacing: -4px; margin: 25px 0 18px;
 }
-
-.section-heading p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.8;
-  margin-top:17px;
+.gradient {
+  background: linear-gradient(100deg, #b59cff, #72d7ff);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-
-/* AI SHOWCASE */
-
-.ai-section {
-  padding:100px 0 130px;
+.hero p { max-width: 650px; margin: 0 auto; color: var(--muted); line-height: 1.8; font-size: 17px; }
+.actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 13px; margin-top: 32px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 22px; border-radius: 13px;
+  font-weight: 700; font-size: 14px; transition: .2s;
 }
-
-.ai-layout {
-  display:grid;
-  grid-template-columns:1fr .95fr;
-  align-items:center;
-  gap:85px;
+.btn:hover { transform: translateY(-3px); }
+.primary {
+  color: #080912; background: linear-gradient(110deg, #b69cff, #77d9ff);
+  box-shadow: 0 8px 30px rgba(130,110,255,.22);
 }
-
-.ai-visual {
-  display:flex;
-  justify-content:center;
-  position:relative;
-}
-
-.ai-glow {
-  position:absolute;
-  width:320px;
-  height:500px;
-  border-radius:50%;
-  background:#8765ff;
-  filter:blur(130px);
-  opacity:.2;
-}
-
-.phone-frame {
-  position:relative;
-  width:min(345px,100%);
-  padding:9px;
-  border-radius:45px;
-  background:linear-gradient(
-    140deg,#5dcaff,#8e64ff,#ed6fc1,#ffb65c,#6beba7
-  );
-  box-shadow:0 0 60px #9476ff30,0 35px 90px #0008;
-}
-
-.phone-screen {
-  overflow:hidden;
-  border-radius:36px;
-  background:#08090e;
-  padding:4px;
-}
-
-.phone-screen img {
-  display:block;
-  width:100%;
-  height:auto;
-  border-radius:32px;
-}
-
-.image-fallback {
-  display:none;
-  padding:100px 20px;
-  text-align:center;
-  color:var(--muted);
-}
-
-.ai-caption {
-  text-align:center;
-  font-size:10px;
-  color:#9090a3;
-  letter-spacing:2px;
-  margin-top:20px;
-}
-
-.ai-info h3 {
-  font-size:clamp(34px,5vw,48px);
-  letter-spacing:-3px;
-  margin-bottom:18px;
-}
-
-.ai-info>p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.9;
-  margin-bottom:28px;
-}
-
-.ai-list {
-  display:grid;
-  gap:13px;
-}
-
-.ai-item {
-  display:flex;
-  align-items:center;
-  gap:15px;
-  padding:17px;
-  border-radius:17px;
-  transition:.25s;
-}
-
-.ai-item:hover { transform:translateX(5px); }
-
-.ai-icon {
-  width:43px;
-  height:43px;
-  flex-shrink:0;
-  display:grid;
-  place-items:center;
-  border-radius:13px;
-  background:rgba(165,137,255,.13);
-  border:1px solid rgba(165,137,255,.2);
-  font-size:19px;
-}
-
-.ai-item h4 {
-  font-size:12px;
-  margin-bottom:5px;
-}
-
-.ai-item p {
-  color:var(--muted);
-  font-size:11px;
-  line-height:1.6;
-}
-
-/* FEATURES */
-
-.features-section {
-  padding:90px 0 130px;
-}
-
-.bento {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-}
-
-.feature {
-  min-height:220px;
-  border-radius:23px;
-  padding:28px;
-  position:relative;
-  overflow:hidden;
-  transition:.3s;
-}
-
-.feature:hover {
-  transform:translateY(-6px);
-}
-
-.feature.large { grid-column:span 2; }
-
-.feature-icon {
-  width:48px;
-  height:48px;
-  border-radius:15px;
-  display:grid;
-  place-items:center;
-  background:rgba(163,139,255,.14);
-  border:1px solid rgba(163,139,255,.22);
-  font-size:22px;
-  margin-bottom:25px;
-}
-
-.feature h3 {
-  font-size:17px;
-  margin-bottom:10px;
-}
-
-.feature p {
-  max-width:350px;
-  font-size:12px;
-  line-height:1.9;
-  color:var(--muted);
-}
-
-.feature::after {
-  content:"";
-  position:absolute;
-  width:120px;
-  height:120px;
-  border-radius:50%;
-  background:#8c72ff;
-  filter:blur(80px);
-  opacity:.25;
-  right:-50px;
-  bottom:-70px;
-}
-
-/* DOWNLOAD */
-
-.download-section {
-  padding:65px 0 130px;
-}
-
-.download-panel {
-  text-align:center;
-  border-radius:30px;
-  padding:70px 25px;
+.secondary { background: var(--panel); border: 1px solid var(--border); }
+.hero-art {
+  margin: 65px auto 0; max-width: 850px; min-height: 280px;
+  border: 1px solid var(--border); border-radius: 26px;
   background:
-    radial-gradient(ellipse at 50% 0%,#9d7bff35,transparent 65%),
-    linear-gradient(130deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
+    radial-gradient(ellipse at 50% 100%, rgba(125,95,255,.22), transparent 60%),
+    linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.025));
+  display: grid; place-items: center; overflow: hidden;
+  box-shadow: 0 30px 100px rgba(0,0,0,.25);
 }
-
-.download-panel h2 {
-  font-size:clamp(35px,6vw,58px);
-  letter-spacing:-3px;
+.art-content { text-align: center; padding: 35px; }
+.art-symbol {
+  width: 100px; height: 100px; margin: 0 auto 20px;
+  border-radius: 30px; display: grid; place-items: center;
+  font-size: 48px; font-weight: 900;
+  background: linear-gradient(135deg, #9674ff, #53c9ff);
+  box-shadow: 0 15px 55px rgba(125,100,255,.35);
 }
-
-.download-panel>p {
-  color:var(--muted);
-  font-size:13px;
-  margin:20px 0 30px;
+.art-content strong { display: block; font-size: 24px; }
+.art-content span { color: var(--muted); font-size: 13px; display: block; margin-top: 8px; }
+section { padding: 65px 0; }
+.section-heading { text-align: center; margin-bottom: 35px; }
+.section-heading h2 { font-size: clamp(28px, 4vw, 42px); letter-spacing: -1.5px; margin: 0 0 12px; }
+.section-heading p { color: var(--muted); margin: 0; line-height: 1.7; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card {
+  padding: 25px; border-radius: 19px; background: var(--panel);
+  border: 1px solid var(--border); backdrop-filter: blur(18px);
+  transition: .2s;
 }
-
-.metadata {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:28px;
+.card:hover { transform: translateY(-4px); border-color: rgba(170,145,255,.4); }
+.card-icon {
+  width: 43px; height: 43px; border-radius: 13px;
+  display: grid; place-items: center; font-size: 20px;
+  background: rgba(155,123,255,.15); margin-bottom: 18px;
 }
-
-.meta {
-  padding:11px 16px;
-  border-radius:12px;
-  color:#c7c4d7;
-  font-size:11px;
+.card h3 { margin: 0 0 9px; font-size: 17px; }
+.card p { color: var(--muted); font-size: 14px; line-height: 1.7; margin: 0; }
+.showcase {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: center;
 }
-
-/* DEVELOPER */
-
-.developer-section {
-  padding:30px 0 130px;
-  max-width:900px;
+.showcase-image {
+  min-height: 300px; border-radius: 22px; overflow: hidden;
+  border: 1px solid var(--border); background: var(--panel);
+  display: grid; place-items: center;
 }
-
-.developer {
-  padding:32px;
-  border-radius:25px;
-  display:flex;
-  align-items:center;
-  gap:24px;
+.showcase-image img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
+.image-fallback { padding: 25px; text-align: center; color: var(--muted); }
+.showcase-copy h2 { font-size: 35px; letter-spacing: -1px; margin: 0 0 15px; }
+.showcase-copy p { color: var(--muted); line-height: 1.8; }
+.download-panel {
+  text-align: center; padding: 55px 25px; border-radius: 25px;
+  border: 1px solid rgba(165,140,255,.25);
+  background: radial-gradient(ellipse at 50% 0%, rgba(135,105,255,.2), transparent 65%), var(--panel);
 }
-
-.avatar {
-  width:78px;
-  height:78px;
-  min-width:78px;
-  display:grid;
-  place-items:center;
-  border-radius:23px;
-  background:linear-gradient(135deg,#a98cff,#5d9eff);
-  font-size:30px;
-  font-weight:900;
-  box-shadow:0 0 40px #9278ff45;
-}
-
-.dev-info h3 { font-size:22px; }
-
-.dev-info p {
-  color:var(--muted);
-  font-size:12px;
-  margin:8px 0 17px;
-}
-
-.socials {
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-}
-
-.social {
-  padding:11px 14px;
-  border-radius:11px;
-  border:1px solid var(--border);
-  background:rgba(255,255,255,.045);
-  font-size:11px;
-  transition:.2s;
-}
-
-.social:hover {
-  background:#987cff25;
-  border-color:#b29bff;
-}
-
-/* FOOTER */
-
-footer {
-  border-top:1px solid var(--border);
-  padding:40px 20px;
-  text-align:center;
-}
-
-footer p {
-  color:#85869a;
-  font-size:11px;
-  margin-top:13px;
-}
-
-.footer-links {
-  margin-top:20px;
-}
-
-.footer-links a {
-  color:#b3b0c3;
-  font-size:11px;
-  margin:0 9px;
-}
-
-/* ANIMATIONS */
-
-.reveal {
-  opacity:0;
-  transform:translateY(28px);
-  transition:opacity .8s,transform .8s;
-}
-
-.reveal.visible {
-  opacity:1;
-  transform:translateY(0);
-}
-
-@media(max-width:800px) {
-  nav { gap:13px; }
-  .ai-layout { grid-template-columns:1fr;gap:65px; }
-  .ai-info { order:-1; }
-  .bento { grid-template-columns:repeat(2,1fr); }
-  .feature.large { grid-column:span 2; }
-}
-
-@media(max-width:650px) {
-  .nav-wrap { top:9px;width:96%; }
-  header { min-height:62px;padding:10px 14px; }
-  .menu { display:block; }
-  nav {
-    display:none;
-    position:absolute;
-    top:72px;
-    left:0;
-    right:0;
-    padding:22px;
-    border-radius:20px;
-    flex-direction:column;
-    align-items:stretch;
-    background:rgba(12,13,23,.96);
-    backdrop-filter:blur(30px);
-    border:1px solid var(--border);
-  }
-  nav.open { display:flex; }
-  nav a { padding:8px; }
-  .nav-right { gap:8px; }
-  .hero { min-height:740px;padding-top:160px; }
-  .hero h1 { font-size:57px;letter-spacing:-4px; }
-  .hero-description { font-size:13px; }
-  .buttons { width:100%;max-width:330px; }
-  .btn { width:100%; }
-  section { width:91%; }
-  .bento { grid-template-columns:1fr; }
-  .feature.large { grid-column:span 1; }
-  .developer { flex-direction:column;text-align:center; }
-  .socials { justify-content:center; }
-  .download-panel { padding:50px 20px; }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    animation:none!important;
-    scroll-behavior:auto!important;
-    transition:none!important;
-  }
-  .reveal { opacity:1;transform:none; }
+.download-panel h2 { font-size: 36px; margin: 0 0 12px; }
+.download-panel p { color: var(--muted); line-height: 1.7; margin-bottom: 25px; }
+footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 13px; }
+.footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; }
+.socials { display: flex; gap: 18px; }
+.socials a:hover { color: white; }
+@media(max-width: 760px) {
+  .navlinks { gap: 12px; }
+  .navlinks a { display: none; }
+  .hero { padding: 75px 0 55px; }
+  h1 { letter-spacing: -2px; }
+  .grid { grid-template-columns: 1fr; }
+  .showcase { grid-template-columns: 1fr; }
+  .hero-art { min-height: 230px; margin-top: 45px; }
+  section { padding: 48px 0; }
 }
 </style>
 </head>
 
 <body>
-
-<div class="background">
-  <div class="background-grid"></div>
-  <div class="aurora a1"></div>
-  <div class="aurora a2"></div>
-  <div class="aurora a3"></div>
-</div>
-
-<!-- NAVIGATION -->
-
-<div class="nav-wrap">
-<header class="glass">
-
-  <a href="#" class="logo">AUREVEX<span>OS</span></a>
-
-  <nav id="nav">
-    <a href="#ai" data-i18n="navAI">Aurevex AI</a>
-    <a href="#features" data-i18n="navFeatures">Features</a>
-    <a href="#download" data-i18n="navDownload">Download</a>
-    <a href="#developer" data-i18n="navDeveloper">Developer</a>
-  </nav>
-
-  <div class="nav-right">
-    <select class="language" id="language" aria-label="Select language">
-      <option value="en">🇬🇧 EN</option>
-      <option value="ro">🇷🇴 RO</option>
-      <option value="ru">🇷🇺 RU</option>
-    </select>
-
-    <a class="nav-button" href="https://github.com/sandusimbotean-ui/AurevexOS-3.5/releases/latest" data-i18n="getStarted">
-      Get started ↗
-    </a>
-
-    <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#">
+        <span class="logo">A</span>
+        <span>AUREVEX<span class="gradient">OS</span></span>
+      </a>
+      <div class="navlinks">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#ai" data-i18n="navAI">Aurevex AI</a>
+        <a href="#download" data-i18n="navDownload">Download</a>
+        <select id="language" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="ro">Română</option>
+          <option value="ru">Русский</option>
+        </select>
+      </div>
+    </nav>
   </div>
-
 </header>
-</div>
 
 <main>
+  <section class="hero container">
+    <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">ANDROID LAUNCHER</span></div>
+    <h1 data-i18n="headline">A new experience.<br><span class="gradient">AurevexOS.</span></h1>
+    <p data-i18n="intro">Make your Android home screen feel like yours. Discover a cleaner interface, useful customization, and a fresh way to interact with your phone.</p>
+    <div class="actions">
+      <a class="btn primary" href="#download" data-i18n="getStarted">Get AurevexOS ↓</a>
+      <a class="btn secondary" href="#features" data-i18n="explore">Explore features</a>
+    </div>
 
-<!-- HERO -->
-
-<section class="hero">
-
-  <div class="badge glass">
-    <span class="status-dot"></span>
-    <span data-i18n="heroBadge">AUREVEXOS 3.5 · ANDROID</span>
-  </div>
-
-  <h1 data-i18n="heroTitle">
-    Android,<br><span class="gradient">reimagined.</span>
-  </h1>
-
-  <p class="hero-description" data-i18n="heroDescription">
-    A different approach to Android.
-    Discover a modern launcher combining personalization,
-    refined aesthetics and Aurevex AI.
-  </p>
-
-  <div class="buttons">
-    <a class="btn primary" href="https://github.com/sandusimbotean-ui/AurevexOS-3.5/releases/latest">
-      ↓ <span data-i18n="heroDownload">Explore downloads</span>
-    </a>
-
-    <a class="btn secondary" href="#ai">
-      <span data-i18n="heroExplore">Discover Aurevex AI</span> →
-    </a>
-  </div>
-
-  <div class="hero-bottom" data-i18n="heroBottom">
-    A NEW PERSPECTIVE ON ANDROID
-  </div>
-
-</section>
-
-<!-- AUREVEX AI -->
-
-<section class="ai-section" id="ai">
-
-  <div class="section-heading reveal">
-    <div class="eyebrow">AUREVEX INTELLIGENCE</div>
-    <h2 data-i18n="aiHeading">
-      A new way to<br><span class="gradient">interact.</span>
-    </h2>
-    <p data-i18n="aiSubheading">
-      Introducing Aurevex AI.
-    </p>
-  </div>
-
-  <div class="ai-layout">
-
-    <div class="ai-visual reveal">
-      <div class="ai-glow"></div>
-
-      <div>
-        <div class="phone-frame">
-          <div class="phone-screen">
-            <img
-              src="images/aurevex-ai.jpg"
-              alt="Aurevex AI interface"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-
-            <div class="image-fallback">
-              <div style="font-size:40px">✦</div>
-              <p>Aurevex AI</p>
-              <small data-i18n="imageMissing">
-                Upload the Aurevex AI screenshot to display it here.
-              </small>
-            </div>
-          </div>
-        </div>
-
-        <div class="ai-caption" data-i18n="aiCaption">
-          AUREVEX AI · INTERFACE SHOWCASE
-        </div>
+    <div class="hero-art">
+      <div class="art-content">
+        <div class="art-symbol">A</div>
+        <strong>AurevexOS</strong>
+        <span data-i18n="artCaption">Your phone. Your experience.</span>
       </div>
     </div>
+  </section>
 
-    <div class="ai-info reveal">
+  <section id="features" class="container">
+    <div class="section-heading">
+      <h2 data-i18n="featuresTitle">Designed around you.</h2>
+      <p data-i18n="featuresSubtitle">A more personal Android home screen.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-icon">✦</div>
+        <h3 data-i18n="f1Title">Personalization</h3>
+        <p data-i18n="f1Text">Customize the look and feel of your home screen to match your style.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">◈</div>
+        <h3 data-i18n="f2Title">Modern interface</h3>
+        <p data-i18n="f2Text">A clean interface with thoughtful layouts and a consistent visual style.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3 data-i18n="f3Title">Made for Android</h3>
+        <p data-i18n="f3Text">A launcher experience designed to work on your Android device.</p>
+      </article>
+    </div>
+  </section>
 
-      <div class="eyebrow" data-i18n="aiEyebrow">
-        YOUR DEVICE. A NEW INTELLIGENCE.
+  <section id="ai" class="container">
+    <div class="showcase">
+      <div class="showcase-image">
+        <img src="images/aurevex-ai.jpg" alt="Aurevex AI interface preview"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <div class="image-fallback" style="display:none">
+          <div style="font-size:42px;margin-bottom:12px">✧</div>
+          <strong>Aurevex AI</strong>
+          <p data-i18n="imageMissing">Add your screenshot at docs/images/aurevex-ai.jpg to show it here.</p>
+        </div>
       </div>
-
-      <h3>Aurevex <span class="gradient">AI.</span></h3>
-
-      <p data-i18n="aiDescription">
-        Meet the AI experience inside AurevexOS.
-        A glass-inspired assistant interface bringing
-        voice interaction, text input and useful
-        customization actions together.
-      </p>
-
-      <div class="ai-list">
-
-        <div class="ai-item glass">
-          <div class="ai-icon">🎙️</div>
-          <div>
-            <h4 data-i18n="voiceTitle">Voice interaction</h4>
-            <p data-i18n="voiceDescription">Interact with Aurevex AI through voice.</p>
-          </div>
-        </div>
-
-        <div class="ai-item glass">
-          <div class="ai-icon">🎨</div>
-          <div>
-            <h4 data-i18n="themeTitle">Random Theme</h4>
-            <p data-i18n="themeDescription">Explore different visual themes.</p>
-          </div>
-        </div>
-
-        <div class="ai-item glass">
-          <div class="ai-icon">🔔</div>
-          <div>
-            <h4 data-i18n="notificationTitle">Read Notifications</h4>
-            <p data-i18n="notificationDescription">A notification-reading feature.</p>
-          </div>
-        </div>
-
-        <div class="ai-item glass">
-          <div class="ai-icon">💎</div>
-          <div>
-            <h4 data-i18n="refractionTitle">iOS Refraction</h4>
-            <p data-i18n="refractionDescription">An expressive glass visual effect.</p>
-          </div>
-        </div>
-
+      <div class="showcase-copy">
+        <div class="eyebrow">✧ AUREVEX</div>
+        <h2 data-i18n="aiTitle">Meet Aurevex AI.</h2>
+        <p data-i18n="aiText">Discover the Aurevex AI experience. See the feature in action in the app and explore what it can do.</p>
       </div>
     </div>
+  </section>
 
-  </div>
-</section>
-
-<!-- FEATURES -->
-
-<section class="features-section" id="features">
-
-  <div class="section-heading reveal">
-    <div class="eyebrow" data-i18n="featuresEyebrow">THE EXPERIENCE</div>
-    <h2 data-i18n="featuresHeading">
-      Every detail.<br><span class="gradient">A different feeling.</span>
-    </h2>
-    <p data-i18n="featuresDescription">
-      Designed around personalization and visual refinement.
-    </p>
-  </div>
-
-  <div class="bento">
-
-    <article class="feature glass large reveal">
-      <div class="feature-icon">✨</div>
-      <h3 data-i18n="f1Title">A distinctive identity</h3>
-      <p data-i18n="f1Description">
-        A modern visual direction with carefully designed
-        interfaces and expressive aesthetics.
-      </p>
-    </article>
-
-    <article class="feature glass reveal">
-      <div class="feature-icon">🎨</div>
-      <h3 data-i18n="f2Title">Personalization</h3>
-      <p data-i18n="f2Description">
-        Customize your launcher and its appearance.
-      </p>
-    </article>
-
-    <article class="feature glass reveal">
-      <div class="feature-icon">🌙</div>
-      <h3 data-i18n="f3Title">Dark & Light</h3>
-      <p data-i18n="f3Description">
-        Choose your preferred appearance.
-      </p>
-    </article>
-
-    <article class="feature glass reveal">
-      <div class="feature-icon">⚙️</div>
-      <h3 data-i18n="f4Title">Launcher settings</h3>
-      <p data-i18n="f4Description">
-        Configure your launcher and its available options.
-      </p>
-    </article>
-
-    <article class="feature glass large reveal">
-      <div class="feature-icon">🫧</div>
-      <h3 data-i18n="f5Title">Frosted aesthetics</h3>
-      <p data-i18n="f5Description">
-        Translucent surfaces, layered reflections
-        and atmospheric visual elements.
-      </p>
-    </article>
-
-  </div>
-</section>
-
-<!-- DOWNLOAD -->
-
-<section class="download-section" id="download">
-
-  <div class="download-panel glass reveal">
-
-    <div class="eyebrow" data-i18n="downloadEyebrow">
-      GET AUREVEXOS
+  <section id="download" class="container">
+    <div class="download-panel">
+      <div class="eyebrow"><span class="dot"></span><span data-i18n="downloadEyebrow">GET THE APP</span></div>
+      <h2 data-i18n="downloadTitle">Ready for AurevexOS?</h2>
+      <p data-i18n="downloadText">Download the Android APK and install AurevexOS on your device.</p>
+      <a class="btn primary" id="downloadButton"
+         href="https://github.com/sandusimbotean-ui/AurevexOS-3.5/releases/latest/download/AurevexOS-3.5.apk"
+         data-i18n="downloadButton">↓ Download APK</a>
+      <p style="font-size:12px;margin:18px 0 0" data-i18n="downloadNote">Android APK · Hosted on GitHub Releases</p>
     </div>
+  </section>
+</main>
 
-    <h2 data-i18n="downloadHeading">
-      Your Android.<br><span class="gradient">Your experience.</span>
-    </h2>
-
-    <p data-i18n="downloadDescription">
-      Discover AurevexOS 3.5.
-    </p>
-
-    <a class="btn primary"
-       href="https://github.com/sandusimbotean-ui/AurevexOS-3.5/releases/latest">
-       ↓ <span data-i18n="downloadButton">Download AurevexOS 3.5</span>
-    </a>
-
-    <div class="metadata">
-      <span class="meta glass">📱 Android</span>
-      <span class="meta glass">📦 APK</span>
-      <span class="meta glass">VERSION 3.5</span>
+<footer>
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> AurevexOS. <span data-i18n="rights">All rights reserved.</span></span>
+    <div class="socials">
+      <a href="https://youtube.com/@alecsxsi_07" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/alecsxsi/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://github.com/sandusimbotean-ui" target="_blank" rel="noopener">GitHub</a>
     </div>
-
   </div>
-</section>
+</footer>
 
-<!-- DEVELOPER -->
+<script>
+const translations = {
+  en: {
+    navFeatures:"Features", navAI:"Aurevex AI", navDownload:"Download",
+    eyebrow:"ANDROID LAUNCHER",
+    headline:'A new experience.<br><span class="gradient">AurevexOS.</span>',
+    intro:"Make your Android home screen feel like yours. Discover a cleaner interface, useful customization, and a fresh way to interact with your phone.",
+    getStarted:"Get AurevexOS ↓", explore:"Explore features",
+    artCaption:"Your phone. Your experience.",
+    featuresTitle:"Designed around you.", featuresSubtitle:"A more personal Android home screen.",
+    f1Title:"Personalization", f1Text:"Customize the look and feel of your home screen to match your style.",
+    f2Title:"Modern interface", f2Text:"A clean interface with thoughtful layouts and a consistent visual style.",
+    f3Title:"Made for Android", f3Text:"A launcher experience designed to work on your Android device.",
+    aiTitle:"Meet Aurevex AI.", aiText:"Discover the Aurevex AI experience. See the feature in action in the app and explore what it can do.",
+    imageMissing:"Add your screenshot at docs/images/aurevex-ai.jpg to show it here.",
+    downloadEyebrow:"GET THE APP", downloadTitle:"Ready for AurevexOS?",
+    downloadText:"Download the Android APK and install AurevexOS on your device.",
+    downloadButton:"↓ Download APK", downloadNote:"Android APK · Hosted on GitHub Releases",
+    rights:"All rights reserved."
+  },
+  ro: {
+    navFeatures:"Funcții", navAI:"Aurevex AI", navDownload:"Descărcare",
+    eyebrow:"LAUNCHER ANDROID",
+    headline:'O experiență nouă.<br><span class="gradient">AurevexOS.</span>',
+    intro:"Personalizează ecranul principal Android. Descoperă o interfață mai curată și mai multe opțiuni de personalizare.",
+    getStarted:"Obține AurevexOS ↓", explore:"Explorează funcțiile",
+    artCaption:"Telefonul tău. Experiența ta.",
+    featuresTitle:"Creat pentru tine.", featuresSubtitle:"Un ecran principal Android mai personal.",
+    f1Title:"Personalizare", f1Text:"Personalizează aspectul ecranului principal după stilul tău.",
+    f2Title:"Interfață modernă", f2Text:"O interfață curată, cu un design coerent și atent realizat.",
+    f3Title:"Creat pentru Android", f3Text:"O experiență de launcher concepută pentru dispozitive Android.",
+    aiTitle:"Descoperă Aurevex AI.", aiText:"Descoperă experiența Aurevex AI și vezi funcția în aplicație.",
+    imageMissing:"Adaugă captura în docs/images/aurevex-ai.jpg pentru a o afișa aici.",
+    downloadEyebrow:"DESCARCĂ APLICAȚIA", downloadTitle:"Ești gata pentru AurevexOS?",
+    downloadText:"Descarcă fișierul APK Android și instalează AurevexOS pe dispozitiv.",
+    downloadButton:"↓ Descarcă APK", downloadNote:"APK Android · Găzduit pe GitHub Releases",
+    rights:"Toate drepturile rezervate."
+  },
+  ru: {
+    navFeatures:"Функции", navAI:"Aurevex AI", navDownload:"Скачать",
+    eyebrow:"ЛАУНЧЕР ДЛЯ ANDROID",
+    headline:'Новый опыт.<br><span class="gradient">AurevexOS.</span>',
+    intro:"Сделайте главный экран Android своим. Оцените чистый интерфейс и возможности персонализации.",
+    getStarted:"Получить AurevexOS ↓", explore:"Все функции",
+    artCaption:"Твой телефон. Твой опыт.",
+    featuresTitle:"Создан для тебя.", featuresSubtitle:"Более персональный главный экран Android.",
+    f1Title:"Персонализация", f1Text:"Настройте внешний вид главного экрана под свой стиль.",
+    f2Title:"Современный интерфейс", f2Text:"Чистый интерфейс с продуманным и единым дизайном.",
+    f3Title:"Для Android", f3Text:"Лаунчер, разработанный для устройств Android.",
+    aiTitle:"Познакомьтесь с Aurevex AI.", aiText:"Откройте для себя Aurevex AI и посмотрите, как эта функция работает в приложении.",
+    imageMissing:"Добавьте изображение в docs/images/aurevex-ai.jpg, чтобы оно отображалось здесь.",
+    downloadEyebrow:"ПОЛУЧИТЬ ПРИЛОЖЕНИЕ", downloadTitle:"Готовы к AurevexOS?",
+    downloadText:"Скачайте APK-файл Android и установите AurevexOS на своё устройство.",
+    downloadButton:"↓ Скачать APK", downloadNote:"Android APK · GitHub Releases",
+    rights:"Все права защищены."
+  }
+};
 
-<section class="developer-section" id="developer">
+const languageSelect = document.getElementById("language");
 
-  <div class="section-heading reveal">
-    <div class="eyebrow" data-i18n="creatorEyebrow">THE CREATOR</div>
-    <h2 data-i18n="creatorHeading">
-      Meet the <span class="gradient">developer.</span>
-    </h2>
-    <p data-i18n="creatorDescription">
-      Behind the AurevexOS project.
-    </p>
-  </div>
+function setLanguage(language) {
+  const dictionary = translations[language] || translations.en;
+  document.documentElement.lang = language;
 
-  <div class="developer glass reveal">
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (dictionary[key]) element.innerHTML = dictionary[key];
+  });
 
-    <div class="avatar">A</div>
+  localStorage.setItem("aurevex-language", language);
+}
 
-    <div class="dev-info">
-      <h3>Alex Simbotean</h3>
+const savedLanguage = localStorage.getItem("aurevex-language") || "en";
+languageSelect.value = savedLanguage;
+setLanguage(savedLanguage);
+languageSelect.addEventListener("change", event => setLanguage(event.target.value));
 
-      <p data-i18n="developerRole">
-        Independent developer · AurevexOS creator
-      </p>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+                                                      </html>
 
-      <div class="socials">
-
-        <a class="social"
-           href="https://youtube.com/@alecsxsi_07"
-           target="_blank" rel="noopener noreferrer">
-           ▶ YouTube ↗
-        <
