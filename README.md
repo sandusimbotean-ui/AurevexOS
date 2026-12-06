@@ -4,13 +4,17 @@
 
 <p align="center">
   <strong>A modern Android launcher, designed for a different experience.</strong>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Version-4.0-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge" />
-</p>---
+</p>
 
-# 🌟 About AurevexOS
+---
+
+## 🌟 About AurevexOS
 
 AurevexOS is an independent Android launcher project focused on bringing a modern, customizable and refined experience to Android devices.
 
@@ -18,7 +22,7 @@ Built with attention to detail, visual consistency, performance and everyday usa
 
 Our goal is simple: make your Android experience feel different.
 
-⚡ Features
+## ✨ Features
 
 - 🎨 Modern and customizable interface
 - 🌙 Dark and light appearance
@@ -28,13 +32,17 @@ Our goal is simple: make your Android experience feel different.
 - ⚙️ Dedicated launcher settings
 - 🧩 Personalization options
 - 🚀 Performance-focused development
+- 🕹️ New Control Center
+- 🎖️ Customizable Always On Display
+- 🔒 Customizable lockscreen
 
 Features may vary depending on the release.
 
-📥 Download AurevexOS
-https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.3.5.apk
+## 📥 Download AurevexOS 4.0
 
-Current version: 4.0
+[**⬇️ Download AurevexOS 4.0 APK**](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.0.apk)
+
+**Current version: 4.0**
 
 1. Download the latest APK.
 2. Open the downloaded file.
@@ -42,47 +50,51 @@ Current version: 4.0
 4. Open AurevexOS.
 5. Set it as your default launcher if desired.
 
-📱 Compatibility
+## 📱 Compatibility
 
-Information|Android Version Min. 8
-Application| AurevexOS
-Version| 3.5
-Platform| Android
-Format| APK
-Distribution| GitHub Releases
+| Information | Details |
+|---|---|
+| Application | AurevexOS |
+| Version | 4.0 |
+| Platform | Android |
+| Minimum Android version | 8 |
+| Format | APK |
+| Distribution | GitHub Releases |
 
-🌐 Connect With Us
+## 🌐 Connect With Us
 
 Follow the project and stay updated!
 
 <p align="center">
   <a href="https://github.com/sandusimbotean-ui">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://youtube.com/@alecsxsi_07">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/alecsxsi?evlk=MXA3ZGJ0dnd1OWtoZA==">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="https://www.instagram.com/alecsxsi">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</p>🛠️ Project Information
+</p>
+
+## 🛠️ Project Information
 
 - Project: AurevexOS
-- Release: 3.5
+- Release: 4.0
 - Category: Android Launcher
 - Distribution: GitHub
 - Developer: Alecsxsi
 
-⚖️ Disclaimer
+## ⚖️ Disclaimer
 
-AurevexOS is an independent Android and a one person launcher project. It is not affiliated with, endorsed by, or officially connected to Google, Samsung or other Android manufacturers.
+AurevexOS is an independent Android launcher project. It is not affiliated with, endorsed by, or officially connected to Google, Samsung or other Android manufacturers.
 
 ---
 
 <p align="center">
-  <strong>🚀 AUREVEXOS 3.5</strong>
-  <br/>
+  <strong>🚀 AUREVEXOS 4.0</strong>
+  <br />
   <i>Built for a different Android experience.</i>
-  <br/><br/>
+  <br /><br />
   ⭐ Star the repository if you like the project!
 </p>
