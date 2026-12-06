@@ -1,11 +1,11 @@
-# 🚀 AurevexOS 3.5
+# 🚀 AurevexOS 4.0
 
 ✨ A new experience. A different perspective.
 
 <p align="center">
   <strong>A modern Android launcher, designed for a different experience.</strong>
 </p><p align="center">
-  <img src="https://img.shields.io/badge/Version-3.5-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Version-4.0-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge" />
 </p>---
@@ -34,7 +34,7 @@ Features may vary depending on the release.
 📥 Download AurevexOS
 https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.3.5.apk
 
-Current version: 3.5
+Current version: 4.0
 
 1. Download the latest APK.
 2. Open the downloaded file.
