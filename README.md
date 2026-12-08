@@ -1,384 +1,177 @@
 <div align="center">
 
-# ✦ AurevexOS 4.0 ✦
+# ✦ AurevexOS 4.1 ✦
 
-### The launcher that turns every Android screen into a personal experience
+### A more personal Android experience—with Liquid Glass, smarter controls and room to make it yours.
 
-[![Download AurevexOS 4.0](https://img.shields.io/badge/⬇️_DOWNLOAD-AUREVEXOS_4.0-7C5CFC?style=for-the-badge)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.0.apk)
-[![Latest Release](https://img.shields.io/badge/Release-4.0-68D4FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.0)
-[![Platform](https://img.shields.io/badge/Platform-Android-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS)
-[![Status](https://img.shields.io/badge/Status-Beta-FFB020?style=for-the-badge)](https://github.com/sandusimbotean-ui/AurevexOS/releases)
+[![Download AurevexOS 4.1](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.1-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk)
+[![Release 4.1](https://img.shields.io/badge/LATEST_RELEASE-4.1-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.1)
+[![Android](https://img.shields.io/badge/PLATFORM-Android-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases)
 
-**Designed around you. Built for a different Android experience.**
+**AurevexOS 4.1 — a major leap in customization, motion and control.**
+
+[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.1) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
 
 </div>
 
 ---
 
-## 🌌 AurevexOS
+## 🌌 What is AurevexOS?
 
-AurevexOS is an independent Android launcher created to make the home screen feel less generic and more personal. It combines visual customization, a clean interface, useful everyday controls and a set of distinctive system experiences into one evolving project.
+AurevexOS is an independent Android launcher project focused on turning the familiar home screen into a more expressive, customizable experience. Version **4.1** expands that idea with a Liquid Glass visual engine, animated home-screen effects, Dynamic Island overlays, widgets, deeper personalization, on-device AI features and optional Shizuku-powered system tools.
 
-Version **4.0** brings a major visual and functional step forward, with a new Control Center, refreshed homescreen presentation, customizable Always On Display and an improved lockscreen.
-
-> **AurevexOS is a passion project made by one developer.** It is still in active development, so devices and Android versions may provide slightly different experiences.
+> AurevexOS is an ambitious, independently developed project. Features can behave differently across Android versions and device manufacturers. Some capabilities need supported Android versions, permissions, or a separately installed and authorized Shizuku service.
 
 <div align="center">
 
-### `Your phone. Your style. Your experience.`
+### `Your screen. Your style. Your Aurevex.`
 
 </div>
 
 ---
 
-## 🚀 AurevexOS 4.0 Highlights
+## ✨ What's new in 4.1
 
-<table>
-<tr>
-<td width="50%">
+### 🪟 Liquid Glass visual engine
 
-### 🕹️ New Control Center
+- GPU-driven Liquid Glass shader effects on Android 13 and later
+- Three signature looks: **Frosted**, **Clear** and **Blur**
+- 15 material presets, from Iridescent Opal and Chromatic Prism to Emerald Aurora and Opaque Ceramic
+- Live Playground controls for blur, clarity, highlights, lens pull and chromatic dispersion
+- Accelerometer-responsive lighting and interactive touch glow
+- Nine live Aurora wallpapers and optional ambient effects, including bokeh, snowfall, fireflies and sakura petals
+- Optional edge lighting, with multiple color styles
 
-A faster, cleaner and more modern place for essential controls.
+### 🏝️ Dynamic Island and system overlays
 
-- Quick access to important settings
-- Refined tiles and visual hierarchy
-- Designed for fast one-handed use
-- Consistent AurevexOS visual language
+- Dynamic Island overlay that can remain available over other apps when the required overlay permission is granted
+- Live Cards for media, calls, navigation, timers and Bluetooth audio
+- Pull, tap and hold interactions, with configurable actions and position controls
+- Control Center and Notification Center overlays with swipe navigation
+- Charging and low-battery alerts
 
-</td>
-<td width="50%">
+### 🏠 A more expressive homescreen
 
-### 🏠 Refined Homescreen
+- 25 page transitions and 8 app-launch animation styles
+- macOS-inspired Dock Wave magnification and visionOS-inspired Tilt Parallax
+- Jiggle Edit Mode, Spotlight search, App Deck and categorized App Library
+- Smart Widget Stack, native Android AppWidgetHost shelf, Edge Shelf and Quick Notes
+- App layout, sorting and custom ordering options
 
-Make your launcher feel organized, expressive and uniquely yours.
+### 🎨 Icons and personalization
 
-- Cool, modern icon presentation
-- Clean app organization
-- Visual customization options
-- Smooth Android launcher experience
+- Built-in SolidGlass 27 icon catalog, with 952 package-to-image mappings
+- Light, Dark, DarkNS, Clear Light and Clear Dark icon variants
+- Support for installed third-party Nova, ADW, Apex and Go icon packs
+- iOS-era icon styles, tinted variants, custom icon shapes and unread badges
+- Theme and visual controls across the launcher
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+### 🔒 Lockscreen, AOD and privacy
 
-### 🎖️ Customizable Always On Display
+- Four-tab Lockscreen Studio: Clock, Widgets, Depth and Security
+- Dedicated Always-On Display editor, effects and custom wallpaper options
+- Depth-effect and wake-overlay experiences
+- PIN vault supporting 4–8 digits, biometric unlock and PIN recovery
+- Hidden or locked apps, protected PIN entry and Recents preview privacy
+- Screen Time dashboard and encrypted local notification history
 
-Keep important information visible while the screen is idle.
+### 🤖 Aurevex AI and helpful tools
 
-- Customizable appearance
-- Useful ambient-screen information
-- Modern visual presentation
-- Personal display preferences
+- On-device Aurevex AI voice experience, including wake phrases and natural-language launcher actions
+- Voice selection, text-to-speech and ambient sounds
+- Notification history and media-session tracking
+- Settings search, permissions-readiness dashboard, onboarding and JSON backup/restore
 
-</td>
-<td width="50%">
+### 🛠️ Optional Shizuku tools
 
-### 🌵 Advanced Lockscreen
+For users who choose to set up and authorize Shizuku, AurevexOS 4.1 includes a suite of device controls such as refresh-rate and DPI options, animation and font scaling, Private DNS presets, immersive display controls, Doze and battery tools, app management, and a shell interface.
 
-A lockscreen with a clean style and plenty of customization.
+**Shizuku is optional.** These system-level actions depend on Android version, device manufacturer, Shizuku availability and the permissions you grant. Review each action carefully; system settings and app management can affect device behavior.
 
-- Personalizable settings
-- Refined visual details
-- Integrated AurevexOS experience
-- Designed for everyday usability
+### ⚡ Performance and settings
 
-</td>
-</tr>
-</table>
+- Parallel icon loading and optimized page interactions
+- Redesigned settings with pill-style navigation and live search
+- Permissions-readiness dashboard and JSON settings backup/restore
+- Remote configuration and software-update checks
+- Improved resume and memory handling
 
----
-
-## ✨ Feature Collection
-
-### 🎨 Interface and Personalization
-
-- Modern gradient-inspired visual system
-- Personalized accent colors
-- Clean layout and visual hierarchy
-- Consistent icons and interface details
-- Customizable launcher appearance
-- Dark and light visual experiences
-- Configurable lockscreen presentation
-- Customizable Always On Display appearance
-
-### 🧭 Home Screen Experience
-
-- Organized application access
-- Improved app shortcuts
-- Personal home-screen arrangements
-- Refined visual spacing
-- Faster access to commonly used actions
-- Launcher settings designed around the user
-
-### ⚡ Performance and Usability
-
-- Performance-focused development
-- Smooth interface transitions
-- Clear, accessible settings
-- Practical device controls
-- Familiar Android interaction patterns
-- Continual bug fixes and optimization work
-
-### 🕹️ Control Center
-
-- Modern and compact control layout
-- Fast access to key settings
-- Easy-to-read status controls
-- Device actions without unnecessary distractions
-- Designed for quick interactions
-
-### 🤖 Aurevex AI
-
-Aurevex AI explores a more natural and connected phone experience. The project aims to make useful AI interactions feel integrated into the AurevexOS interface rather than separated from it.
-
-- AI-inspired interaction experience
-- Integrated product direction
-- Future-ready feature foundation
-- Designed to evolve with AurevexOS
-
-> Aurevex AI features and availability may expand in later releases.
+For the full implementation details, consult the [v4.1 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.1).
 
 ---
 
 ## 📸 Screenshots
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c984fdaa-312a-4dc8-902a-ba3488525cb3" alt="AurevexOS Control Center" width="270" />
-  <img src="https://github.com/user-attachments/assets/5af71771-3db3-4c56-bad2-812c3d9167e5" alt="AurevexOS homescreen" width="270" />
-  <img src="https://github.com/user-attachments/assets/561071f1-38ec-4d53-a2b6-83f573d3f1f9" alt="AurevexOS Always On Display" width="270" />
-</p>
+These screenshots illustrate the AurevexOS interface; the 4.1 release adds many more visual styles and settings.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b41890e9-9781-47e6-b9fc-c4c998934ec2" alt="AurevexOS lockscreen" width="270" />
-  <img src="images/aurevex-ai.jpg" alt="Aurevex AI preview" width="270" />
+  <img src="https://github.com/user-attachments/assets/c984fdaa-312a-4dc8-902a-ba3488525cb3" alt="AurevexOS Control Center" width="210" />
+  <img src="https://github.com/user-attachments/assets/5af71771-3db3-4c56-bad2-812c3d9167e5" alt="AurevexOS homescreen" width="210" />
+  <img src="https://github.com/user-attachments/assets/561071f1-38ec-4d53-a2b6-83f573d3f1f9" alt="AurevexOS Always On Display" width="210" />
+  <img src="https://github.com/user-attachments/assets/b41890e9-9781-47e6-b9fc-c4c998934ec2" alt="AurevexOS lockscreen" width="210" />
 </p>
 
 ---
 
-## 📥 Download AurevexOS 4.0
+## 📥 Download and install
 
 <div align="center">
 
-[![DOWNLOAD APK](https://img.shields.io/badge/⬇️_DOWNLOAD-AUREVEXOS_4.0-7C5CFC?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.0.apk)
+[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.1-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk)
 
-### AurevexOS.4.0.apk
-
-**Latest package:** [Download directly](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.0.apk)  
-**Release notes:** [AurevexOS 4.0](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.0)
+**APK:** [`AurevexOS.4.1.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk)  ·  **Release notes:** [v4.1](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.1)
 
 </div>
 
-### Installation Guide
+1. Download the APK from the official GitHub release.
+2. Open it on your Android device and allow your chosen installer to install apps from this source if Android asks.
+3. Follow Android's installation prompts, then launch AurevexOS.
+4. Select it as your default home app if you'd like to use it as your launcher.
+5. Grant optional permissions only for features you intend to use. Overlay features need overlay permission; Shizuku tools require a separately set up and authorized Shizuku service.
 
-1. Download `AurevexOS.4.0.apk` from the button above.
-2. Open the downloaded APK using your Android file manager or browser.
-3. Allow installation from the selected app if Android asks for permission.
-4. Wait for Android to complete the installation.
-5. Open AurevexOS.
-6. Choose AurevexOS as the default launcher if you want to use it full-time.
-
-### Before Installing
-
-- APK installations require the **Install unknown apps** permission on modern Android versions.
-- Android may display a Play Protect or unknown-source warning for independent APK releases.
-- Remove or disable old launcher settings only if you do not plan to return to your previous launcher.
-- Restart your device after installation if the launcher does not apply immediately.
-
-> AurevexOS is not distributed through Google Play unless a future official release is announced.
+To switch back, choose another home app in Android's default-app settings. Android may show its standard warnings for APKs installed outside an app store.
 
 ---
 
-## 📱 Compatibility
+## 📱 Compatibility notes
 
-| Specification | Details |
-|---|---|
-| Application | AurevexOS |
-| Latest release | 4.0 |
-| Platform | Android |
-| Minimum Android version | Android 8.0 |
-| Package format | APK |
-| Distribution | GitHub Releases |
-| Release status | Beta |
-| Recommended use | Personal Android device |
+AurevexOS features depend on the Android version, hardware and manufacturer software. **The Liquid Glass shader uses Android's RuntimeShader API on Android 13 and later**; other features may have different requirements. Overlays, notifications, widgets, biometric unlock, Shizuku and system controls each have their own permission or device requirements.
 
-Compatibility, animations and some advanced settings can vary depending on:
-
-- Android version
-- Manufacturer interface
-- Device model
-- Available RAM
-- Screen resolution
-- Accessibility settings
-- Battery and performance restrictions
+No single minimum Android version or universal device compatibility is asserted here. Check the release notes and report device-specific issues with your Android version and model.
 
 ---
 
-## 🧰 Under the Hood
+## 🧭 Project and feedback
 
-AurevexOS is primarily an HTML-based project, which keeps the repository focused on the launcher experience and its interface.
+AurevexOS is developed independently by **Alecsxsi**. The project is evolving, and community reports help identify device-specific bugs and improve usability.
 
-| Repository Area | Purpose |
-|---|---|
-| `index.html` | Main AurevexOS project website |
-| `README.md` | Project documentation |
-| `images/` | Preview and visual assets |
-| GitHub Releases | APK distribution and release information |
+When reporting an issue, include:
 
-```text
-AurevexOS/
-├── index.html
-├── README.md
-└── images/
-    └── aurevex-ai.jpg
-```
+- Device model and Android version
+- AurevexOS version and feature involved
+- Steps to reproduce and expected behavior
+- Screenshots or logs when appropriate (remove personal information first)
+
+[Open an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues) · [Browse releases](https://github.com/sandusimbotean-ui/AurevexOS/releases) · [GitHub profile](https://github.com/sandusimbotean-ui)
 
 ---
 
-## 🧭 Development Roadmap
+## ⚖️ Important notes
 
-### Current Focus
+AurevexOS is an independent project and is not affiliated with or endorsed by Google, Samsung, Apple or other device manufacturers. Android and related marks belong to their respective owners. References to other platform styles describe design inspiration, not affiliation.
 
-- [x] AurevexOS 4.0 release
-- [x] New Control Center
-- [x] Refreshed homescreen visuals
-- [x] Customizable Always On Display
-- [x] Expanded lockscreen customization
-- [ ] Expanded stability testing
-- [ ] Broader Android compatibility
-
-### Future Ideas
-
-- Advanced theme presets
-- User-created icon themes
-- Widget customization improvements
-- Wallpaper and depth-effect tools
-- Expanded animation controls
-- More accessibility options
-- Additional Aurevex AI interactions
-- Backup and restore for customization profiles
-- Multiple launcher layouts
-- Enhanced privacy controls
-
-Roadmap items are ideas and are not guaranteed release promises.
-
----
-
-## 🧪 Beta Testing
-
-AurevexOS is ideal for users who enjoy experimenting with alternative Android interfaces.
-
-Beta testers can help by reporting:
-
-- Crashes or unexpected restarts
-- Incompatibility with the default launcher settings
-- Missing permissions or broken controls
-- Layout problems on different resolutions
-- Animation and performance issues
-- Accessibility problems
-- APK installation and update problems
-
-Please include as much detail as possible when creating a report.
-
----
-
-## ❓ Frequently Asked Questions
-
-### Is AurevexOS available on Google Play?
-
-Not at this time. Releases are distributed through GitHub Releases.
-
-### Is AurevexOS free?
-
-AurevexOS is an independent project and its 4.0 APK is distributed through GitHub. Future distribution or licensing terms may be announced with a release.
-
-### Does AurevexOS replace all Android apps?
-
-No. AurevexOS is a launcher experience that organizes the home screen and app environment. Existing Android apps remain installed unless you remove them separately.
-
-### Can I return to my previous launcher?
-
-Yes. Open Android's default-app or home-launcher settings and select your previous launcher.
-
-### Does it support every Android device?
-
-Compatibility varies. Android 8.0 or later is listed as the minimum, but manufacturer changes can affect certain features.
-
-### Where can I report bugs?
-
-Use the repository's **Issues** tab. Include your Android version, device model and clear reproduction steps.
-
----
-
-## 🤝 Contributing and Feedback
-
-AurevexOS is an independent project, but community feedback helps shape future releases.
-
-### How to Report a Bug
-
-- Open a new GitHub Issue
-- Describe what you expected
-- Describe what actually happened
-- List exact reproduction steps
-- Include your device model and Android version
-- Attach screenshots or a screen recording when useful
-
-### Feature Suggestions
-
-Feature requests are welcome, especially when they include:
-
-- The problem the feature solves
-- Example user workflows
-- Similar behavior from another app or launcher
-- Whether the request affects accessibility or compatibility
-
----
-
-## 🌐 Connect
-
-<p align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@alecsxsi_07)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alecsxsi/)
-
-</p>
-
----
-
-## 🛠️ Project Information
-
-| Project | Information |
-|---|---|
-| Name | AurevexOS |
-| Latest release | 4.0 |
-| Category | Android Launcher |
-| Developer | Alecsxsi |
-| Distribution | GitHub Releases |
-| Repository language | HTML |
-| Project type | Independent mobile launcher |
-
----
-
-## ⚖️ Disclaimer
-
-AurevexOS is an independent Android launcher project developed by one person. It is not affiliated with, endorsed by, or officially connected to Google, Samsung or other Android manufacturers.
-
-Android and the Android logo are trademarks of Google LLC. AurevexOS and Aurevex AI are independent project names and may evolve throughout development.
-
-Installing an APK outside an official app store carries the usual risk of third-party distribution. Download AurevexOS only from this repository or the official AurevexOS release page.
+Install APKs only from a source you trust. Review Android permission prompts and understand optional system actions before enabling them. Shizuku is a separate project/service and is not required for normal launcher use.
 
 ---
 
 <div align="center">
 
-# AurevexOS 4.0
+## AurevexOS 4.1
 
-### Your phone. Your style. Your experience.
+**More glass. More motion. More ways to make it yours.**
 
-[⬇️ Download AurevexOS 4.0](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.0.apk)
+[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.1)
 
-⭐ **Star the repository and follow the project for future updates!**
+⭐ If AurevexOS interests you, consider starring the repository.
 
 </div>
