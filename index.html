@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b12">
-  <meta name="description" content="Meet AurevexOS 4.1: a liquid-glass Android launcher with Dynamic Island, live widgets, on-device AI, deep customization and rootless Shizuku tools.">
-  <meta property="og:title" content="AurevexOS 4.1 — A new dimension for Android">
-  <meta property="og:description" content="Liquid Glass, Dynamic Island, smart tools and a homescreen that moves with you.">
+  <meta name="description" content="Meet AurevexOS 4.2: a liquid-glass Android launcher with Dynamic Island, a Depth Effect Lock Screen, Aurevex AI, Shizuku tools and 30+ Studio apps.">
+  <meta property="og:title" content="AurevexOS 4.2 — A sharper Android experience">
+  <meta property="og:description" content="Liquid Glass, Reachability, smarter AI and a smoother homescreen built for everyday use.">
   <meta property="og:type" content="website">
-  <title>AurevexOS 4.1 — A new dimension for Android</title>
+  <title>AurevexOS 4.2 — A sharper Android experience</title>
   <style>
     :root {
       color-scheme: dark;
@@ -45,7 +45,7 @@
     .topbar { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(255,255,255,.075); background: rgba(8,11,18,.72); backdrop-filter: blur(22px); }
     nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 14px; font-weight: 900; letter-spacing: 1.1px; }
-    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.3); border-radius: 13px; background: linear-gradient(145deg, rgba(255,255,255,.35), rgba(151,128,255,.2) 45%, rgba(88,207,234,.25)); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 8px 26px rgba(104,104,219,.28); font-size: 19px; }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.3); border-radius: 13px; background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.045)); box-shadow: inset 0 1px 0 rgba(255,255,255,.16); }
     .brand em { color: var(--blue); font-style: normal; }
     .nav-links { display: flex; align-items: center; gap: 27px; color: var(--muted); font-size: 13px; font-weight: 650; }
     .nav-links a:hover { color: white; }
@@ -58,7 +58,7 @@
     .gradient { color: transparent; background: linear-gradient(100deg, #c0aaff 4%, #88ddff 54%, #b4f2dc 100%); background-clip: text; -webkit-background-clip: text; }
     .hero-copy { max-width: 570px; margin: 0; color: var(--muted); font-size: 17px; line-height: 1.75; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
-    .button { min-height: 51px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 20px; border: 1px solid var(--line); border-radius: 15px; font-size: 13px; font-weight: 850; transition: transform .2s, box-shadow .2s, background .2s; }
+    .button { min-height: 51px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 20px; border: 1px solid var(--line); border-radius: 15px; font-size: 13px; font-weight: 800; transition: transform .25s, box-shadow .25s, border-color .25s; }
     .button:hover { transform: translateY(-2px); }
     .button-primary { border-color: transparent; color: #080b12; background: linear-gradient(105deg, #c5b2ff, #8ee1ff 72%, #b5f2d8); box-shadow: 0 12px 34px rgba(125,149,255,.2); }
     .button-primary:hover { box-shadow: 0 16px 42px rgba(125,149,255,.34); }
@@ -66,15 +66,15 @@
     .release-note { margin-top: 14px; color: #7f8999; font-size: 11px; }
     .visual { position: relative; min-height: 570px; display: grid; place-items: center; isolation: isolate; }
     .visual::before { content: ""; position: absolute; z-index: -1; width: 370px; height: 370px; border-radius: 50%; background: rgba(124,113,246,.23); filter: blur(85px); }
-    .orb { position: absolute; width: 345px; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; background: radial-gradient(circle at 30% 23%, rgba(255,255,255,.28), transparent 20%), linear-gradient(140deg, rgba(177,160,255,.17), rgba(85,208,230,.055) 50%, rgba(255,255,255,.015)); box-shadow: inset 0 0 50px rgba(255,255,255,.06), 0 0 100px rgba(110,133,255,.12); }
-    .phone { position: relative; z-index: 2; width: 255px; height: 526px; overflow: hidden; border: 7px solid #222633; border-radius: 39px; background: #111521; box-shadow: 0 32px 85px rgba(0,0,0,.62), inset 0 0 0 1px rgba(255,255,255,.16); transform: rotate(3deg); }
+    .orb { position: absolute; width: 345px; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; background: radial-gradient(circle at 30% 23%, rgba(255,255,255,.28), transparent 13%, rgba(154,157,255,.11) 38%, transparent 62%), rgba(255,255,255,.025); box-shadow: inset 14px 12px 28px rgba(255,255,255,.055), 0 25px 70px rgba(0,0,0,.25); }
+    .phone { position: relative; z-index: 2; width: 255px; height: 526px; overflow: hidden; border: 7px solid #222633; border-radius: 39px; background: #111521; box-shadow: 0 32px 85px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.15); }
     .phone::after { content: ""; position: absolute; top: 9px; left: 50%; width: 78px; height: 20px; transform: translateX(-50%); border-radius: 99px; background: #06080d; box-shadow: 0 1px 0 rgba(255,255,255,.08); }
     .phone img { width: 100%; height: 100%; object-fit: cover; }
-    .glass-chip { position: absolute; z-index: 3; left: 1%; top: 21%; max-width: 180px; padding: 13px 15px; border: 1px solid rgba(255,255,255,.18); border-radius: 17px; background: linear-gradient(130deg, rgba(255,255,255,.17), rgba(255,255,255,.055)); backdrop-filter: blur(18px); box-shadow: 0 18px 48px rgba(0,0,0,.25); }
+    .glass-chip { position: absolute; z-index: 3; left: 1%; top: 21%; max-width: 180px; padding: 13px 15px; border: 1px solid rgba(255,255,255,.18); border-radius: 17px; background: linear-gradient(145deg, rgba(255,255,255,.18), rgba(255,255,255,.055)); backdrop-filter: blur(16px); box-shadow: 0 18px 35px rgba(0,0,0,.22); }
     .glass-chip strong, .glass-chip span { display: block; }
     .glass-chip strong { font-size: 12px; }
     .glass-chip span { margin-top: 4px; color: #c1c6d3; font-size: 10px; }
-    .spec-chip { position: absolute; z-index: 3; right: 0; bottom: 17%; padding: 12px 15px; border: 1px solid rgba(255,255,255,.15); border-radius: 16px; background: rgba(15,19,30,.76); backdrop-filter: blur(16px); color: #e7e9f1; font-size: 11px; box-shadow: 0 18px 46px rgba(0,0,0,.3); }
+    .spec-chip { position: absolute; z-index: 3; right: 0; bottom: 17%; padding: 12px 15px; border: 1px solid rgba(255,255,255,.15); border-radius: 16px; background: rgba(15,19,30,.76); backdrop-filter: blur(12px); font-size: 10px; }
     .spec-chip b { color: var(--mint); }
     section { padding: 84px 0; }
     .section-heading { max-width: 700px; margin: 0 auto 39px; text-align: center; }
@@ -82,9 +82,9 @@
     h2 { margin: 13px 0 12px; font-size: clamp(36px, 5vw, 58px); line-height: 1; letter-spacing: -.065em; }
     .section-heading p { max-width: 620px; margin: 0 auto; color: var(--muted); line-height: 1.75; font-size: 14px; }
     .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .feature { min-height: 215px; padding: 23px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)); transition: transform .22s, border-color .22s, background .22s; }
+    .feature { min-height: 215px; padding: 23px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)); transition: transform .25s, border-color .25s, background .25s; }
     .feature:hover { transform: translateY(-5px); border-color: rgba(158,174,255,.38); background: linear-gradient(145deg, rgba(255,255,255,.1), rgba(255,255,255,.035)); }
-    .feature-icon { width: 43px; height: 43px; display: grid; place-items: center; margin-bottom: 17px; border: 1px solid rgba(169,158,255,.2); border-radius: 14px; background: linear-gradient(145deg, rgba(171,151,255,.18), rgba(100,213,235,.08)); color: #d4cbff; font-size: 19px; }
+    .feature-icon { width: 43px; height: 43px; display: grid; place-items: center; margin-bottom: 17px; border: 1px solid rgba(169,158,255,.2); border-radius: 14px; background: linear-gradient(145deg, rgba(181,165,255,.16), rgba(114,213,255,.07)); }
     .feature h3 { margin: 0 0 8px; font-size: 16px; letter-spacing: -.02em; }
     .feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .feature-wide { grid-column: span 2; }
@@ -95,14 +95,14 @@
     .showcase-main p, .showcase-side p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
     .showcase-main img { width: 100%; height: 310px; object-fit: cover; object-position: top; border: 5px solid #222633; border-radius: 23px; box-shadow: 0 20px 45px rgba(0,0,0,.35); }
     .showcase-side { display: grid; grid-template-rows: 1fr 1fr; gap: 18px; }
-    .showcase-side article { min-height: 170px; display: flex; flex-direction: column; justify-content: end; padding: 24px; background: radial-gradient(circle at 100% 0%, rgba(129,153,255,.17), transparent 58%), var(--surface); }
+    .showcase-side article { min-height: 170px; display: flex; flex-direction: column; justify-content: end; padding: 24px; background: radial-gradient(circle at 100% 0%, rgba(129,153,255,.17), transparent 55%), var(--surface); }
     .tag { margin-bottom: 13px; color: var(--blue); font-size: 10px; font-weight: 850; letter-spacing: 1.2px; text-transform: uppercase; }
     .screens-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .screen { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 21px; background: var(--surface); }
     .screen img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; transition: transform .4s; }
     .screen:hover img { transform: scale(1.035); }
-    .screen-label { position: absolute; right: 9px; bottom: 9px; left: 9px; padding: 12px; border: 1px solid rgba(255,255,255,.15); border-radius: 13px; background: rgba(9,12,19,.78); backdrop-filter: blur(12px); font-size: 12px; font-weight: 800; }
-    .download-panel { position: relative; overflow: hidden; max-width: 950px; margin-inline: auto; padding: 66px 24px; text-align: center; border: 1px solid rgba(177,164,255,.25); border-radius: 30px; background: radial-gradient(ellipse at 50% -5%, rgba(162,145,255,.28), transparent 62%), linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)); }
+    .screen-label { position: absolute; right: 9px; bottom: 9px; left: 9px; padding: 12px; border: 1px solid rgba(255,255,255,.15); border-radius: 13px; background: rgba(9,12,19,.78); backdrop-filter: blur(12px); font-size: 11px; font-weight: 800; }
+    .download-panel { position: relative; overflow: hidden; max-width: 950px; margin-inline: auto; padding: 66px 24px; text-align: center; border: 1px solid rgba(177,164,255,.25); border-radius: 30px; background: radial-gradient(circle at 50% 0%, rgba(171,149,255,.17), transparent 45%), linear-gradient(145deg, rgba(255,255,255,.065), rgba(255,255,255,.018)); }
     .download-panel::before, .download-panel::after { content: ""; position: absolute; width: 230px; height: 230px; border: 1px solid rgba(255,255,255,.08); border-radius: 50%; pointer-events: none; }
     .download-panel::before { top: -150px; left: 8%; box-shadow: 0 0 0 24px rgba(255,255,255,.018), 0 0 0 48px rgba(255,255,255,.012); }
     .download-panel::after { right: 7%; bottom: -180px; box-shadow: 0 0 0 24px rgba(255,255,255,.018), 0 0 0 48px rgba(255,255,255,.012); }
@@ -180,7 +180,7 @@
       <div class="nav-links">
         <a href="#experience">Experience</a>
         <a href="#screenshots">Screenshots</a>
-        <a class="nav-download" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest">Release notes ↗</a>
+        <a class="nav-download" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2">Release notes ↗</a>
       </div>
     </nav>
   </header>
@@ -188,38 +188,38 @@
   <main id="top">
     <section class="hero container">
       <div class="hero-content">
-        <div class="release-pill"><span class="live-dot" aria-hidden="true"></span> Introducing AurevexOS 4.1</div>
-        <h1>Android,<br><span class="gradient">in a new light.</span></h1>
-        <p class="hero-copy">Meet your phone’s next dimension. AurevexOS 4.1 brings physics-based Liquid Glass, a Dynamic Island that follows you across apps, thoughtful widgets and powerful tools—all shaped around your everyday.</p>
+        <div class="release-pill"><span class="live-dot" aria-hidden="true"></span> Introducing AurevexOS 4.2</div>
+        <h1>Android,<br><span class="gradient">sharper than ever.</span></h1>
+        <p class="hero-copy">Meet AurevexOS 4.2: a smoother Android launcher with refined Liquid Glass, iOS-inspired reachability, an interactive Dynamic Island, smarter Aurevex AI and a richer Studio Suite.</p>
         <div class="actions">
-          <a class="button button-primary" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk">Get AurevexOS 4.1 <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk">Get AurevexOS 4.2 <span aria-hidden="true">↓</span></a>
           <a class="button button-glass" href="#experience">Explore what’s new <span aria-hidden="true">⌄</span></a>
         </div>
-        <p class="release-note">Latest release · v4.1 · Android APK</p>
+        <p class="release-note">Latest release · v4.2 · Android APK</p>
       </div>
       <div class="visual" aria-label="AurevexOS homescreen preview">
         <div class="orb" aria-hidden="true"></div>
         <div class="phone"><img src="https://github.com/user-attachments/assets/5af71771-3db3-4c56-bad2-812c3d9167e5" alt="AurevexOS homescreen with a custom Android layout"></div>
-        <div class="glass-chip"><strong>Liquid Glass</strong><span>Light, depth, and motion.</span></div>
-        <div class="spec-chip"><b>4.1</b> · Made to feel alive</div>
+        <div class="glass-chip"><strong>Liquid Glass</strong><span>Sharper depth and refraction.</span></div>
+        <div class="spec-chip"><b>4.2</b> · Cleaner. Smoother. Smarter.</div>
       </div>
     </section>
 
     <section id="experience" class="container">
       <div class="section-heading">
-        <div class="eyebrow">AurevexOS 4.1 · The experience</div>
-        <h2>More than a <span class="gradient">new look.</span></h2>
-        <p>A major release built around expressive visuals, useful intelligence and deeper control—without losing the speed and familiarity of Android.</p>
+        <div class="eyebrow">AurevexOS 4.2 · The experience</div>
+        <h2>Refined where it <span class="gradient">matters.</span></h2>
+        <p>A focused release that improves everyday motion, interaction and visual polish—without losing the speed and familiarity of Android.</p>
       </div>
       <div class="feature-grid">
-        <article class="feature feature-wide"><div class="feature-icon" aria-hidden="true">◉</div><h3>Physics-based Liquid Glass</h3><p>GPU-powered glass, light-responsive highlights and three signature styles meet a library of material presets. Tune blur, clarity and refraction in the live Playground.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">⌁</div><h3>Dynamic Island, everywhere</h3><p>Media, calls, navigation, timers and more in a responsive pill that stays with you across apps.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">✦</div><h3>A home screen in motion</h3><p>Dock Wave, Tilt Parallax, expressive transitions, ambient particles, smart stacks and native Android widgets.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">◌</div><h3>Make it yours</h3><p>952 built-in SolidGlass icons, third-party icon packs, app categories, custom layouts and Aurora wallpapers.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">⌑</div><h3>Lock screen, reimagined</h3><p>A four-tab Lock Screen Studio, depth effects, animated Always-On Display and a protected PIN vault.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">✧</div><h3>On-device Aurevex AI</h3><p>Use natural voice commands for launcher controls, quick answers and everyday actions, with a voice picker and ambient sounds.</p></article>
-        <article class="feature feature-wide"><div class="feature-icon" aria-hidden="true">⌘</div><h3>Rootless Shizuku Pro tools</h3><p>Explore system controls from refresh rate and display density to Private DNS, animation speed and app management—with Shizuku support, no root required.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">⟲</div><h3>Settings that keep up</h3><p>Searchable settings, permission readiness, backup and restore, onboarding and multi-language support.</p></article>
+        <article class="feature feature-wide"><div class="feature-icon" aria-hidden="true">◉</div><h3>Sharper Liquid Glass</h3><p>Refined refraction and specular highlights with Clear, Frosted, Blur, Opal, Mercury, Quartz and Holographic finishes.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">⌁</div><h3>Dynamic Island</h3><p>A responsive system overlay for media, calls, navigation and live interactions across your apps.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">✦</div><h3>Faster editing</h3><p>Instant homescreen jiggle mode, crisp iOS-style controls, spring motion and subtle haptics.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">◌</div><h3>Reachability</h3><p>Swipe down on the Dock or ask Aurevex AI to bring the top of the screen within easy one-handed reach.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">⌑</div><h3>Lock screen and AOD</h3><p>Reliable unlocking, synchronized depth effects and smoother transitions between Always-On Display and the Lock Screen.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">✧</div><h3>Smarter Aurevex AI</h3><p>Accurate question routing, live multi-source answers, conversational follow-ups and natural neural voice.</p></article>
+        <article class="feature feature-wide"><div class="feature-icon" aria-hidden="true">⌘</div><h3>Studio Suite and Shizuku</h3><p>Explore 30+ built-in apps and optional Shizuku controls for refresh rate, Private DNS and memory cleanup.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">⟲</div><h3>More reliable media</h3><p>Improved YouTube audio extraction with multi-mirror fallback and a floating AssistiveTouch glass orb.</p></article>
       </div>
     </section>
 
@@ -227,16 +227,16 @@
       <div class="section-heading">
         <div class="eyebrow">Made for your everyday</div>
         <h2>Details with <span class="gradient">depth.</span></h2>
-        <p>From the first swipe to the smallest highlight, AurevexOS brings your Android experience together.</p>
+        <p>From the first swipe to the smallest highlight, AurevexOS brings its visual language together across Android.</p>
       </div>
       <div class="showcase">
         <article class="showcase-main">
-          <div><div class="tag">01 / Personalization</div><h3>Your style, down to the details.</h3><p>Set the mood with Aurora wallpapers, glass materials, icon styles and ambient effects. Preview changes and make the interface feel like yours.</p></div>
+          <div><div class="tag">01 / Personalization</div><h3>Your style, down to the details.</h3><p>Switch glass finishes, customize your layout and use Clean iOS Light as a crisp starting point.</p></div>
           <img src="https://github.com/user-attachments/assets/561071f1-38ec-4d53-a2b6-83f573d3f1f9" alt="AurevexOS ambient display and personalization preview" loading="lazy">
         </article>
         <div class="showcase-side">
           <article><div class="tag">02 / One gesture away</div><h3>Control Center, over your apps.</h3><p>Quick controls and notifications transition together, with live media and Focus modes.</p></article>
-          <article><div class="tag">03 / A little more you</div><h3>A lock screen with presence.</h3><p>Depth, custom clocks and Always-On Display effects make every glance feel considered.</p></article>
+          <article><div class="tag">03 / Depth and presence</div><h3>A lock screen with depth.</h3><p>Subject layering, Clear Glass clocks and synchronized AOD effects make every glance feel considered.</p></article>
         </div>
       </div>
     </section>
@@ -251,16 +251,16 @@
         <article class="screen"><img src="https://github.com/user-attachments/assets/c984fdaa-312a-4dc8-902a-ba3488525cb3" alt="AurevexOS Control Center" loading="lazy"><div class="screen-label">Control Center</div></article>
         <article class="screen"><img src="https://github.com/user-attachments/assets/5af71771-3db3-4c56-bad2-812c3d9167e5" alt="AurevexOS homescreen" loading="lazy"><div class="screen-label">Your homescreen</div></article>
         <article class="screen"><img src="https://github.com/user-attachments/assets/561071f1-38ec-4d53-a2b6-83f573d3f1f9" alt="AurevexOS Always-On Display" loading="lazy"><div class="screen-label">Always-On Display</div></article>
-        <article class="screen"><img src="https://github.com/user-attachments/assets/b41890e9-9781-47e6-b9fc-c4c998934ec2" alt="AurevexOS lock screen" loading="lazy"><div class="screen-label">Lock Screen Studio</div></article>
+        <article class="screen"><img src="https://github.com/user-attachments/assets/b41890e9-9781-47e6-b9fc-c4c998934ec2" alt="AurevexOS lock screen" loading="lazy"><div class="screen-label">Lock screen</div></article>
       </div>
     </section>
 
     <section id="download" class="container">
       <div class="download-panel">
-        <div class="release-pill"><span class="live-dot" aria-hidden="true"></span> Now available · Version 4.1</div>
-        <h2>A new dimension<br><span class="gradient">is waiting.</span></h2>
-        <p>Get the latest AurevexOS release and make your Android feel like yours again.</p>
-        <a class="button button-primary" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.1.apk">Download AurevexOS 4.1 APK <span aria-hidden="true">↓</span></a>
+        <div class="release-pill"><span class="live-dot" aria-hidden="true"></span> Now available · Version 4.2</div>
+        <h2>A sharper dimension<br><span class="gradient">is waiting.</span></h2>
+        <p>Download AurevexOS 4.2 and make your Android feel smoother and more personal.</p>
+        <a class="button button-primary" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk">Download AurevexOS 4.2 APK <span aria-hidden="true">↓</span></a>
       </div>
     </section>
   </main>
@@ -269,7 +269,7 @@
     <div class="container footer-inner">
       <span>© <span id="year"></span> AurevexOS · Crafted for Android</span>
       <div class="socials">
-        <a href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest" target="_blank" rel="noopener noreferrer">Release notes</a>
+        <a href="https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2" target="_blank" rel="noopener noreferrer">Release notes</a>
         <a href="https://github.com/sandusimbotean-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://youtube.com/@alecsxsi_07" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.instagram.com/alecsxsi/" target="_blank" rel="noopener noreferrer">Instagram</a>
