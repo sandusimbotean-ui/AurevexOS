@@ -1,16 +1,16 @@
 <div align="center">
 
-# ✦ AurevexOS 4.2 ✦
+# ✦ AurevexOS 4.3 ✦
 
-### A smoother, smarter Android experience—with sharper Liquid Glass, Aurevex AI and more ways to make it yours.
+### A smoother Android launcher—with reliable unlocking, fluid motion, live app sync and expressive clocks.
 
-[![Download AurevexOS 4.2](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.2-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk)
-[![Release 4.2](https://img.shields.io/badge/LATEST_RELEASE-4.2-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2)
+[![Download AurevexOS 4.3](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.3-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)
+[![Release 4.3](https://img.shields.io/badge/LATEST_RELEASE-4.3-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
 [![Android](https://img.shields.io/badge/PLATFORM-Android-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases)
 
-**AurevexOS 4.2 — cleaner motion, smarter assistance and a refined iOS-inspired experience.**
+**AurevexOS 4.3 — smoother gestures, more reliable unlocking and live app synchronization.**
 
-[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
+[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
 
 </div>
 
@@ -30,43 +30,31 @@ AurevexOS is an independent Android launcher built around a custom **Liquid Glas
 
 ---
 
-## ✨ What's new in 4.2
+## ✨ What's new in 4.3
 
-### 🏠 Homescreen and iOS experience
+### 🔐 Reliable unlocking
 
-- **Clean iOS Light by default:** ships with Clean iOS Light icons and a clean, widget-free homescreen layout.
-- **Instant homescreen edit mode:** holding the homescreen opens the jiggle/edit menu smoothly without lag.
-- **Icon-led edit controls:** crisp iOS-style vector icons for Cancel, Done, Hidden Apps, Wallpaper, Home, Widget and Settings.
-- **iOS Reachability:** swipe down on the Dock or ask Aurevex AI to move the top of the screen within one-handed reach.
-- **AssistiveTouch floating orb:** an optional draggable translucent orb with quick shortcuts.
-- **Spring and haptic motion:** smoother spring physics and subtle feedback across dock magnification, app launches and Dynamic Island transitions.
+- Fingerprint and swipe-up unlock now hand off reliably after the initial device password.
+- A **Tap to Unlock** pill appears after 1.4 seconds.
+- Double-tapping the home bar provides an emergency unlock fallback.
 
-### 🪟 Upgraded Liquid Glass
+### 🌊 Smoother motion
 
-- Sharper refraction and specular highlights with cleaner contrast on light and dark wallpapers.
-- Multiple finishes: **Clear (iOS), Frosted, Blur, Iridescent Opal, Liquid Mercury, Frosted Quartz and Holographic Foil**.
+- Swipe navigation uses a continuous glide curve with a subtle landing settle.
+- App launches begin immediately with icon-anchored scale-up animations.
+- Launcher-only animation speed controls offer **0.5x, 1.0x and 1.5x** without changing Android Developer Options.
 
-### 🔒 Lock screen, Depth Effect and AOD
+### 📦 Live app synchronization
 
-- More reliable swipe-up and biometric unlocking.
-- Smoother Always-On Display transitions.
-- Foreground subject layering in front of the Clear Glass clock.
-- Synchronized scaling from Always-On Display to the Lock Screen.
+- Package broadcasts keep the Home Screen and Spotlight Search in sync with installs, removals, replacements and app changes.
+- The launcher silently refreshes the app inventory when it resumes.
 
-### 🤖 Smarter Aurevex AI and realistic voice
+### 🕰️ Expanded clock collection
 
-- Improved routing for natural questions and live web searches.
-- Multi-source answers combining knowledge, encyclopedic summaries, live web results, weather and currency conversion.
-- Conversational follow-ups such as **“why,” “how,” “explain,”** and **“summarize.”**
-- Natural neural voice selection with balanced pitch, cadence and pauses.
+- Distinct custom Canvas treatments for Rounded, Ultralight, Gaming Cyber, Ultra Bold, Retro Flip, iOS 26 Glass Bold, Architectural Thin, Swiss Stencil, Soft Pill Bold and Classic Roman clocks.
+- Bundled **Branda** and **Chrusty Rock** TTF clock fonts.
 
-### 🛠️ Media, Shizuku and Studio Suite
-
-- Improved YouTube audio link extraction and multi-mirror download fallback.
-- Optional Shizuku controls for 60/90/120 Hz refresh rates, Private DNS ad-blocking and memory cleanup.
-- 30+ built-in Studio apps, including clocks, calculators, converters, audio tools, focus trackers and mini-games.
-
-For the full implementation details, consult the [v4.2 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2).
+For the full implementation details, consult the [v4.3 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3).
 
 ---
 
@@ -85,9 +73,9 @@ For the full implementation details, consult the [v4.2 release notes](https://gi
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.2-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk)
+[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.3-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)
 
-**APK:** [`AurevexOS.v4.2.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk)  ·  **Release notes:** [v4.2](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2)
+**APK:** [`AurevexOS.v4.3.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)  ·  **Release notes:** [v4.3](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
 
 </div>
 
@@ -134,11 +122,11 @@ Install APKs only from a source you trust. Review Android permission prompts and
 
 <div align="center">
 
-## AurevexOS 4.2
+## AurevexOS 4.3
 
-**Sharper glass. Smoother motion. Smarter assistance.**
+**Smoother motion. Reliable unlocking. Live app sync.**
 
-[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.2.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.2)
+[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
 
 ⭐ If AurevexOS interests you, consider starring the repository.
 
