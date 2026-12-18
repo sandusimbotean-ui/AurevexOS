@@ -1,16 +1,16 @@
 <div align="center">
 
-# ✦ AurevexOS 4.3 ✦
+# ✦ AurevexOS 4.4 ✦
 
 ### A smoother Android launcher—with reliable unlocking, fluid motion, live app sync and expressive clocks.
 
-[![Download AurevexOS 4.3](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.3-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)
-[![Release 4.3](https://img.shields.io/badge/LATEST_RELEASE-4.3-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
+[![Download AurevexOS 4.4](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.4-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)
+[![Release 4.4](https://img.shields.io/badge/LATEST_RELEASE-4.4-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
 [![Android](https://img.shields.io/badge/PLATFORM-Android-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases)
 
-**AurevexOS 4.3 — smoother gestures, more reliable unlocking and live app synchronization.**
+**AurevexOS 4.4 — the newest AurevexOS release, with smoother gestures, reliable unlocking and live app synchronization.**
 
-[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
+[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
 
 </div>
 
@@ -30,7 +30,7 @@ AurevexOS is an independent Android launcher built around a custom **Liquid Glas
 
 ---
 
-## ✨ What's new in 4.3
+## ✨ What's included in 4.4
 
 ### 🔐 Reliable unlocking
 
@@ -54,7 +54,7 @@ AurevexOS is an independent Android launcher built around a custom **Liquid Glas
 - Distinct custom Canvas treatments for Rounded, Ultralight, Gaming Cyber, Ultra Bold, Retro Flip, iOS 26 Glass Bold, Architectural Thin, Swiss Stencil, Soft Pill Bold and Classic Roman clocks.
 - Bundled **Branda** and **Chrusty Rock** TTF clock fonts.
 
-For the full implementation details, consult the [v4.3 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3).
+For the full implementation details, consult the [v4.4 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4).
 
 ---
 
@@ -73,9 +73,9 @@ For the full implementation details, consult the [v4.3 release notes](https://gi
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.3-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)
+[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.4-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)
 
-**APK:** [`AurevexOS.v4.3.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk)  ·  **Release notes:** [v4.3](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
+**APK:** [`AurevexOS.v4.4.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)  ·  **Release notes:** [v4.4](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
 
 </div>
 
@@ -122,11 +122,11 @@ Install APKs only from a source you trust. Review Android permission prompts and
 
 <div align="center">
 
-## AurevexOS 4.3
+## AurevexOS 4.4
 
 **Smoother motion. Reliable unlocking. Live app sync.**
 
-[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.3.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.3)
+[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
 
 ⭐ If AurevexOS interests you, consider starring the repository.
 
