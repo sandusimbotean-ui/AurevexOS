@@ -121,6 +121,13 @@
     .download-panel .release-pill { margin-inline: auto; }
     .download-panel h2 { margin: 22px 0 13px; font-size: clamp(40px, 6vw, 64px); }
     .download-panel p { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+    .support-panel { max-width: 950px; margin: 0 auto 84px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; padding: 26px 28px; border: 1px solid rgba(177,164,255,.24); border-radius: 24px; background: linear-gradient(145deg, rgba(255,255,255,.10), rgba(255,255,255,.025)); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 22px 55px rgba(45,38,92,.12); backdrop-filter: blur(18px) saturate(155%); -webkit-backdrop-filter: blur(18px) saturate(155%); }
+    .support-panel .tag { margin-bottom: 7px; }
+    .support-panel h2 { margin: 0 0 7px; font-size: clamp(24px, 4vw, 38px); }
+    .support-panel p { margin: 0; color: var(--muted); font-size: 13px; }
+    .support-link { min-height: 49px; display: inline-flex; align-items: center; gap: 10px; padding: 0 17px; border: 1px solid rgba(255,255,255,.17); border-radius: 15px; background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.06)); box-shadow: inset 0 1px 0 rgba(255,255,255,.16); font-size: 12px; font-weight: 800; transition: transform .25s, border-color .25s, box-shadow .25s; backdrop-filter: blur(14px) saturate(155%); }
+    .support-link:hover { transform: translateY(-3px); border-color: rgba(131,217,255,.42); box-shadow: inset 0 1px 0 rgba(255,255,255,.20), 0 14px 32px rgba(76,128,190,.14); }
+    .support-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px; background: linear-gradient(145deg, rgba(181,165,255,.24), rgba(114,213,255,.11)); }
     footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); font-size: 12px; }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
     .socials { display: flex; gap: 19px; }
@@ -170,6 +177,8 @@
       .screen { border-radius: 16px; }
       .screen-label { padding: 9px; font-size: 10px; }
       .download-panel { padding: 48px 17px; }
+      .support-panel { grid-template-columns: 1fr; margin-bottom: 61px; padding: 22px; text-align: center; }
+      .support-link { justify-self: center; max-width: 100%; }
       .footer-inner { justify-content: center; text-align: center; }
     }
     @media (max-width: 390px) {
@@ -191,6 +200,7 @@
       <div class="nav-links">
         <a href="#experience">Experience</a>
         <a href="#screenshots">Screenshots</a>
+        <a href="mailto:supportaurevexos@gmail.com">Support</a>
         <a class="nav-download" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4">Release notes ↗</a>
       </div>
     </nav>
@@ -274,6 +284,20 @@
         <a class="button button-primary" href="https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk">Download AurevexOS 4.4 APK <span aria-hidden="true">↓</span></a>
       </div>
     </section>
+
+    <section class="container" aria-labelledby="support-heading">
+      <div class="support-panel">
+        <div>
+          <div class="tag">Aurevex Support</div>
+          <h2 id="support-heading">Let’s stay in touch.</h2>
+          <p>Report a bug, ask for help or share your next idea with the AurevexOS team.</p>
+        </div>
+        <a class="support-link" href="mailto:supportaurevexos@gmail.com">
+          <span class="support-icon" aria-hidden="true">✉</span>
+          <span>supportaurevexos@gmail.com</span>
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -281,6 +305,7 @@
       <span>© <span id="year"></span> AurevexOS · Crafted for Android</span>
       <div class="socials">
         <a href="https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4" target="_blank" rel="noopener noreferrer">Release notes</a>
+        <a href="mailto:supportaurevexos@gmail.com">Support</a>
         <a href="https://github.com/sandusimbotean-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://youtube.com/@alecsxsi_07" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.instagram.com/alecsxsi/" target="_blank" rel="noopener noreferrer">Instagram</a>

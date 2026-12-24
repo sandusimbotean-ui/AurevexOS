@@ -12,6 +12,8 @@
 
 [Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
 
+[✉ Contact AurevexOS Support](mailto:supportaurevexos@gmail.com)
+
 </div>
 
 ---
@@ -109,6 +111,12 @@ When reporting an issue, include:
 - Screenshots or logs when appropriate (remove personal information first)
 
 [Open an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues) · [Browse releases](https://github.com/sandusimbotean-ui/AurevexOS/releases) · [GitHub profile](https://github.com/sandusimbotean-ui)
+
+### ✉️ Contact AurevexOS
+
+Need help, have a partnership idea or want to share feedback?
+
+**Support:** [supportaurevexos@gmail.com](mailto:supportaurevexos@gmail.com)
 
 ---
 
