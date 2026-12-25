@@ -1,16 +1,16 @@
 <div align="center">
 
-# ✦ AurevexOS 4.4 ✦
+# ✦ AurevexOS 4.5 · Holiday Edition ✦
 
-### A smoother Android launcher—with reliable unlocking, fluid motion, live app sync and expressive clocks.
+### A festive, faster Android experience—with smarter AI, iOS × One UI controls and a more personal Home Screen.
 
-[![Download AurevexOS 4.4](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.4-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)
-[![Release 4.4](https://img.shields.io/badge/LATEST_RELEASE-4.4-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
+[![Download AurevexOS 4.5](https://img.shields.io/badge/⬇_DOWNLOAD-AUREVEXOS_4.5-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.5.apk)
+[![Release 4.5](https://img.shields.io/badge/LATEST_RELEASE-4.5-69D7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.5)
 [![Android](https://img.shields.io/badge/PLATFORM-Android-34A853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases)
 
-**AurevexOS 4.4 — the newest AurevexOS release, with smoother gestures, reliable unlocking and live app synchronization.**
+**AurevexOS 4.5 Holiday Edition — Frost AI, festive lockscreen touches, a redesigned app store and smoother everyday interactions.**
 
-[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
+[Explore the website](https://sandusimbotean-ui.github.io/AurevexOS/) · [View the release](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.5) · [Report an issue](https://github.com/sandusimbotean-ui/AurevexOS/issues)
 
 [✉ Contact AurevexOS Support](mailto:supportaurevexos@gmail.com)
 
@@ -32,41 +32,47 @@ AurevexOS is an independent Android launcher built around a custom **Liquid Glas
 
 ---
 
-## ✨ What's included in 4.4
+## 🎄 What's new in 4.5
 
-### 🔐 Reliable unlocking
+### 🧠 Aurevex Frost 4.1
 
-- Fingerprint and swipe-up unlock now hand off reliably after the initial device password.
-- A **Tap to Unlock** pill appears after 1.4 seconds.
-- Double-tapping the home bar provides an emergency unlock fallback.
+- Flagship AI model with four-source live synthesis and deeper reasoning.
+- Quick local math and unit conversions, plus smarter web and news summaries.
+- Holiday promotion: the release notes describe a free unlock for installs or updates from **December 23, 2026 through January 2, 2027**.
 
-### 🌊 Smoother motion
+### 🔊 iOS × One UI Volume Panel Pro
 
-- Swipe navigation uses a continuous glide curve with a subtle landing settle.
-- App launches begin immediately with icon-anchored scale-up animations.
-- Launcher-only animation speed controls offer **0.5x, 1.0x and 1.5x** without changing Android Developer Options.
+- Custom volume steps, adjustable placement and three animation styles.
+- A settings sheet offers size, theme, auto-hide and live preview controls.
 
-### 📦 Live app synchronization
+### 🏠 Home Screen and lockscreen
 
-- Package broadcasts keep the Home Screen and Spotlight Search in sync with installs, removals, replacements and app changes.
-- The launcher silently refreshes the app inventory when it resumes.
+- Drag icons across pages to create live folders or swap app positions.
+- Choose from ten unlock-to-home animations and enjoy refreshed lockscreen transitions.
+- Optional Christmas clock ornaments include a Santa hat, holly, reindeer antlers and a golden star; they are **off by default**.
 
-### 🕰️ Expanded clock collection
+### 🛍️ Aurevex App Store
 
-- Distinct custom Canvas treatments for Rounded, Ultralight, Gaming Cyber, Ultra Bold, Retro Flip, iOS 26 Glass Bold, Architectural Thin, Swiss Stencil, Soft Pill Bold and Classic Roman clocks.
-- Bundled **Branda** and **Chrusty Rock** TTF clock fonts.
+- Discover curated picks, featured apps, top games and improved search.
+- Smoother product browsing with edge-swipe navigation and bounded image loading.
 
-For the full implementation details, consult the [v4.4 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4).
+### ✨ Smoother visuals and stability
+
+- Refined Dynamic Island popups with clearer controls and no clipped action buttons.
+- Lighter blur rendering, spring feedback and performance improvements targeting smoother 60fps interactions.
+- Additional lifecycle and crash-safety fixes.
+
+See the [v4.5 release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.5) for full details, screenshots and the Holiday Frost promotion terms.
 
 ---
 
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c984fdaa-312a-4dc8-902a-ba3488525cb3" alt="AurevexOS Control Center" width="210" />
-  <img src="https://github.com/user-attachments/assets/5af71771-3db3-4c56-bad2-812c3d9167e5" alt="AurevexOS homescreen" width="210" />
-  <img src="https://github.com/user-attachments/assets/561071f1-38ec-4d53-a2b6-83f573d3f1f9" alt="AurevexOS Always On Display" width="210" />
-  <img src="https://github.com/user-attachments/assets/b41890e9-9781-47e6-b9fc-c4c998934ec2" alt="AurevexOS lockscreen" width="210" />
+  <img src="https://github.com/user-attachments/assets/061bb39f-cae0-4cbb-b572-625c3d154b62" alt="AurevexOS 4.5 Home Screen folders" width="210" />
+  <img src="https://github.com/user-attachments/assets/7ddcdbdc-bdf2-46bc-a7c2-f037d421f829" alt="AurevexOS 4.5 Dynamic Island popup" width="210" />
+  <img src="https://github.com/user-attachments/assets/3903f177-c143-4308-bece-1c8001d86bc7" alt="AurevexOS 4.5 Volume Panel Pro" width="210" />
+  <img src="https://github.com/user-attachments/assets/e4ff7b93-f15a-4743-80b5-2341fbc59a6a" alt="AurevexOS Frost AI" width="210" />
 </p>
 
 ---
@@ -75,11 +81,13 @@ For the full implementation details, consult the [v4.4 release notes](https://gi
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.4-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)
+[![Download APK](https://img.shields.io/badge/⬇_GET_THE_APK-AUREVEXOS_4.5-9B7CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.5.apk)
 
-**APK:** [`AurevexOS.v4.4.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk)  ·  **Release notes:** [v4.4](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
+**APK:** [`AurevexOS.4.5.apk`](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.5.apk)  ·  **Release notes:** [v4.5](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.5)
 
 </div>
+
+**Upgrading from v4.4?** Install the v4.5 APK over your existing app to keep your layout, settings, folders and signed-in account.
 
 1. Download the APK from the official GitHub release.
 2. Open it on your Android device and allow your chosen installer to install apps from this source if Android asks.
@@ -130,11 +138,11 @@ Install APKs only from a source you trust. Review Android permission prompts and
 
 <div align="center">
 
-## AurevexOS 4.4
+## AurevexOS 4.5 · Holiday Edition
 
-**Smoother motion. Reliable unlocking. Live app sync.**
+**Frost AI. Festive details. A smoother, more personal Android.**
 
-[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.v4.4.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.4)
+[⬇️ Download the latest APK](https://github.com/sandusimbotean-ui/AurevexOS/releases/latest/download/AurevexOS.4.5.apk) · [See the release notes](https://github.com/sandusimbotean-ui/AurevexOS/releases/tag/v4.5)
 
 ⭐ If AurevexOS interests you, consider starring the repository.
 
